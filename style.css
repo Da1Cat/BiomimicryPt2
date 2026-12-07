@@ -121,7 +121,7 @@ h1, h2, h3, h4 {
    ========================================================================== */
 .hero {
   position: relative;
-  padding: 64px 0 72px;
+  padding: 52px 0 60px;
   overflow: hidden;
   border-bottom: 1px solid var(--sand-border);
 }
@@ -142,8 +142,8 @@ h1, h2, h3, h4 {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 48px;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 36px;
   align-items: center;
 }
 
@@ -160,7 +160,7 @@ h1, h2, h3, h4 {
 }
 
 .hero h1 {
-  font-size: 2.65rem;
+  font-size: 2.5rem;
   font-weight: 900;
   margin-bottom: 18px;
   color: var(--earth-dark);
@@ -226,11 +226,18 @@ h1, h2, h3, h4 {
 }
 
 /* Thẻ hiển thị ảnh mặt cắt gò mối */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
 .visual-card {
   background-color: var(--bg-card);
   border: 2px solid var(--earth-brown);
   border-radius: 12px;
-  padding: 18px;
+  padding: 14px;
+  max-width: 390px;
+  width: 100%;
   box-shadow: var(--shadow-md);
 }
 
@@ -238,34 +245,37 @@ h1, h2, h3, h4 {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 800;
   color: var(--earth-brown);
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   border-bottom: 1px dashed var(--sand-border);
-  padding-bottom: 8px;
+  padding-bottom: 6px;
 }
 
 .status-dot {
-  width: 10px;
-  height: 10px;
+  width: 9px;
+  height: 9px;
   background-color: var(--leaf-green);
   border-radius: 50%;
 }
 
 .mound-img {
   width: 100%;
-  height: auto;
+  max-height: 280px;
+  object-fit: contain;
   display: block;
+  margin: 0 auto;
   border-radius: 8px;
   border: 1px solid var(--sand-border);
 }
 
 .visual-caption {
-  font-size: 0.84rem;
+  font-size: 0.78rem;
   color: var(--text-muted);
   text-align: center;
-  margin-top: 10px;
+  margin-top: 8px;
+  line-height: 1.45;
 }
 
 /* ==========================================================================
