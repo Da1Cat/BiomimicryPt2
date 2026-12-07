@@ -592,29 +592,6 @@ h1, h2, h3, h4 {
   color: var(--forest-green);
 }
 
-.test-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 18px;
-  font-size: 0.9rem;
-}
-
-.test-table th {
-  background-color: var(--forest-green);
-  color: #FFFFFF;
-  text-align: left;
-  padding: 10px 12px;
-}
-
-.test-table td {
-  padding: 10px 12px;
-  border-bottom: 1px solid var(--sand-border);
-}
-
-.test-table tr:nth-child(even) td {
-  background-color: var(--bg-cream);
-}
-
 /* ==========================================================================
    FOOTER
    ========================================================================== */
