@@ -57,6 +57,55 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
+   NỀN SAU TIÊU ĐỀ (TITLE BACKDROPS)
+   ========================================================================== */
+.title-backdrop {
+  display: inline-block;
+  background: linear-gradient(120deg, var(--terracotta-light) 0%, #F7DFC4 100%);
+  color: var(--earth-dark);
+  padding: 6px 14px;
+  border-radius: 8px;
+  border-left: 6px solid var(--terracotta);
+  box-shadow: 0 4px 14px rgba(74, 46, 22, 0.08);
+  margin-bottom: 6px;
+}
+
+.heading-bg-terracotta,
+.heading-bg-earth,
+.heading-bg-green,
+.heading-bg-leaf {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+}
+
+.heading-bg-terracotta {
+  background-color: var(--terracotta-light);
+  color: var(--earth-dark);
+  border-left: 5px solid var(--terracotta);
+}
+
+.heading-bg-earth {
+  background-color: #F4ECE1;
+  color: var(--earth-dark);
+  border-left: 5px solid var(--earth-brown);
+}
+
+.heading-bg-green {
+  background-color: var(--leaf-light);
+  color: var(--forest-green);
+  border-left: 5px solid var(--forest-green);
+}
+
+.heading-bg-leaf {
+  background-color: var(--leaf-green);
+  color: var(--earth-dark);
+  border-left: 5px solid var(--gold-accent);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* ==========================================================================
    THANH ĐIỀU HƯỚNG (NAVBAR)
    ========================================================================== */
 .navbar {
@@ -160,14 +209,18 @@ h1, h2, h3, h4 {
 }
 
 .hero h1 {
-  font-size: 2.5rem;
+  font-size: 2.35rem;
   font-weight: 900;
   margin-bottom: 18px;
   color: var(--earth-dark);
 }
 
 .highlight-green {
+  display: inline-block;
+  background-color: var(--leaf-light);
   color: var(--forest-green);
+  padding: 4px 12px;
+  border-radius: 8px;
   border-bottom: 5px solid var(--leaf-green);
 }
 
@@ -276,4 +329,390 @@ h1, h2, h3, h4 {
 
 .visual-caption {
   font-size: 0.78rem;
-  color: var(--text
+  color: var(--text-muted);
+  text-align: center;
+  margin-top: 8px;
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   CÁC SECTION CHUNG & CARDS
+   ========================================================================== */
+.section {
+  padding: 68px 0;
+}
+
+.section-tinted {
+  background-color: #EFE9DC;
+  border-top: 1px solid var(--sand-border);
+  border-bottom: 1px solid var(--sand-border);
+}
+
+.two-col-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.card {
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  padding: 32px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--sand-border);
+}
+
+.card-terracotta {
+  border-top: 6px solid var(--terracotta);
+}
+
+.card-earth {
+  border-top: 6px solid var(--earth-brown);
+}
+
+.card-green-border {
+  border-top: 6px solid var(--forest-green);
+}
+
+.card-badge {
+  display: inline-block;
+  background-color: var(--terracotta);
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.78rem;
+  padding: 5px 12px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+  letter-spacing: 0.5px;
+}
+
+.badge-green {
+  background-color: var(--forest-green);
+}
+
+.card h2 {
+  font-size: 1.35rem;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+  margin: 20px 0 12px;
+  color: var(--earth-brown);
+}
+
+.info-list {
+  list-style: none;
+}
+
+.info-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+  font-size: 0.96rem;
+}
+
+.info-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--terracotta);
+  font-weight: 900;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+/* Box câu hỏi thiết kế */
+.hmw-box {
+  background-color: var(--terracotta-light);
+  border-left: 4px solid var(--terracotta);
+  padding: 16px 20px;
+  border-radius: 0 8px 8px 0;
+  font-weight: 600;
+  color: var(--earth-dark);
+  margin-bottom: 18px;
+}
+
+.criteria-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 14px;
+  background-color: var(--bg-cream);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.criteria-num {
+  background-color: var(--forest-green);
+  color: #FFFFFF;
+  font-weight: 800;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+}
+
+/* ==========================================================================
+   PHÁT TRIỂN Ý TƯỞNG (IDEATE)
+   ========================================================================== */
+.section-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 44px;
+}
+
+.section-tag {
+  display: inline-block;
+  background-color: var(--terracotta);
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.8rem;
+  padding: 5px 14px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.section-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 14px;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.option-card {
+  background-color: var(--bg-card);
+  border-radius: 10px;
+  padding: 28px;
+  border: 2px solid var(--sand-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.option-card.selected {
+  border: 3px solid var(--forest-green);
+  box-shadow: var(--shadow-md);
+}
+
+.selected-ribbon {
+  display: inline-block;
+  background-color: var(--gold-accent);
+  color: var(--earth-dark);
+  font-weight: 800;
+  font-size: 0.78rem;
+  padding: 5px 12px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.unselected-ribbon {
+  display: inline-block;
+  background-color: #E5E0D5;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.option-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.option-desc {
+  margin-bottom: 18px;
+  color: var(--text-muted);
+}
+
+.reason-box {
+  background-color: var(--leaf-light);
+  border-left: 4px solid var(--forest-green);
+  padding: 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+.reason-box ul, .limit-box ul {
+  margin-top: 8px;
+  padding-left: 20px;
+  font-size: 0.93rem;
+}
+
+.reason-box li, .limit-box li {
+  margin-bottom: 6px;
+}
+
+.limit-box {
+  background-color: var(--bg-cream);
+  border-left: 4px solid var(--earth-brown);
+  padding: 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* ==========================================================================
+   SƠ ĐỒ BIOMIMICRY (MÀU PHỤ XANH TỪ SLIDE)
+   ========================================================================== */
+.section-green {
+  background-color: var(--forest-green);
+  color: #FFFFFF;
+}
+
+.section-header.light h2 {
+  color: var(--earth-dark);
+}
+
+.section-tag-green {
+  display: inline-block;
+  background-color: var(--leaf-green);
+  color: var(--earth-dark);
+  font-weight: 800;
+  font-size: 0.8rem;
+  padding: 5px 14px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.flow-container {
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.flow-step {
+  flex: 1;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid var(--leaf-green);
+  border-radius: 12px;
+  padding: 26px 22px;
+  text-align: center;
+}
+
+.flow-step.highlight-step {
+  background-color: var(--leaf-green);
+  color: var(--earth-dark);
+}
+
+.flow-step.highlight-step h4 {
+  color: var(--earth-dark);
+}
+
+.step-icon {
+  width: 38px;
+  height: 38px;
+  background-color: #FFFFFF;
+  color: var(--forest-green);
+  font-weight: 900;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 14px;
+  font-size: 1.1rem;
+}
+
+.flow-step h4 {
+  color: var(--gold-accent);
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+}
+
+.flow-step p {
+  font-size: 0.94rem;
+}
+
+.flow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: var(--leaf-green);
+  font-weight: bold;
+}
+
+/* ==========================================================================
+   TẠO MẪU & KIỂM THỬ
+   ========================================================================== */
+.design-factors {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.factor {
+  background-color: var(--bg-cream);
+  padding: 14px 16px;
+  border-radius: 8px;
+  border-left: 4px solid var(--earth-brown);
+  font-size: 0.95rem;
+}
+
+.test-goal {
+  margin-bottom: 14px;
+  color: var(--forest-green);
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.footer {
+  background-color: var(--earth-dark);
+  color: #EAE2D3;
+  padding: 36px 0;
+  font-size: 0.88rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer h4 {
+  color: var(--gold-accent);
+  margin-bottom: 6px;
+  font-size: 1rem;
+}
+
+.references {
+  max-width: 540px;
+  color: #C9BFA9;
+}
+
+/* ==========================================================================
+   RESPONSIVE (THIẾT BỊ DI ĐỘNG & TABLET)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .hero-grid,
+  .two-col-grid,
+  .options-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .flow-container {
+    flex-direction: column;
+  }
+
+  .flow-arrow {
+    transform: rotate(90deg);
+    padding: 4px 0;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+}
