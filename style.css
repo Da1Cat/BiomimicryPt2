@@ -225,7 +225,7 @@ h1, h2, h3, h4 {
   background-color: #234629;
 }
 
-/* Thẻ mô phỏng SVG */
+/* Thẻ hiển thị ảnh mặt cắt gò mối */
 .visual-card {
   background-color: var(--bg-card);
   border: 2px solid var(--earth-brown);
@@ -241,7 +241,7 @@ h1, h2, h3, h4 {
   font-size: 0.78rem;
   font-weight: 800;
   color: var(--earth-brown);
-  margin-bottom: 10px;
+  margin-bottom: 12px;
   border-bottom: 1px dashed var(--sand-border);
   padding-bottom: 8px;
 }
@@ -253,10 +253,12 @@ h1, h2, h3, h4 {
   border-radius: 50%;
 }
 
-.mound-svg {
+.mound-img {
   width: 100%;
   height: auto;
   display: block;
+  border-radius: 8px;
+  border: 1px solid var(--sand-border);
 }
 
 .visual-caption {
