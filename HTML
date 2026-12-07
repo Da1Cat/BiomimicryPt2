@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biomimicry: Hệ Thống Tổ Mối - Nhóm 2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Thanh điều hướng -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-badge">BIOMIMICRY</span>
+        <span class="logo-text">HỆ THỐNG TỔ MỐI</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#empathize">Thấu cảm</a>
+        <a href="#define">Xác định</a>
+        <a href="#ideate">Ý tưởng</a>
+        <a href="#biomimicry">Sơ đồ sinh học</a>
+        <a href="#prototype">Tạo mẫu & Kiểm thử</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-accent-bar"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="group-tag">NHÓM 2 • CNCN LỚP 3 • THPT ĐINH THIỆN LÝ</div>
+        <h1>GIẢI PHÁP THÔNG GIÓ HẦM TỪ <span class="highlight-green">TỔ MỐI</span></h1>
+        <p class="hero-subtitle">
+          <em>"Innovation Inspired by Nature"</em> — Ứng dụng nguyên lý trao đổi khí đối lưu tự nhiên của gò mối để cải tạo không gian tầng hầm, giảm tích nhiệt và tăng cường lưu thông không khí.
+        </p>
+        <div class="team-members">
+          <strong>Thành viên:</strong> Hữu Dũng, Hoàng Hải, Phúc Khang, Gia An, Hiếu Thảo, Minh Tú
+        </div>
+        <div class="hero-actions">
+          <a href="#ideate" class="btn btn-primary">Khám phá Phương án A</a>
+          <a href="#biomimicry" class="btn btn-secondary">Nguyên lý Sinh học</a>
+        </div>
+      </div>
+
+      <!-- Minh họa trực quan luồng khí (SVG) -->
+      <div class="hero-visual">
+        <div class="visual-card">
+          <div class="visual-header">
+            <span>MÔ PHỎNG ĐỐI LƯU KHÍ TỔ MỐI</span>
+            <span class="status-dot"></span>
+          </div>
+          <svg viewBox="0 0 360 260" class="mound-svg" aria-label="Sơ đồ đối lưu khí trong tổ mối">
+            <!-- Nền đất -->
+            <rect x="0" y="210" width="360" height="50" fill="#5C3A21" rx="4"/>
+            <!-- Thân gò mối -->
+            <path d="M 50 210 C 70 140, 120 40, 180 25 C 240 40, 290 140, 310 210 Z" fill="#8D5524"/>
+            <!-- Khoang rỗng bên trong -->
+            <path d="M 95 210 C 110 155, 145 75, 180 60 C 215 75, 250 155, 265 210 Z" fill="#F6F3EC"/>
+            <!-- Ống dẫn khí trung tâm -->
+            <rect x="168" y="35" width="24" height="150" rx="10" fill="#E6DEC8" stroke="#B84A27" stroke-width="2"/>
+            <!-- Các nhánh dẫn khí -->
+            <path d="M 168 110 L 115 135 M 192 100 L 245 125 M 168 155 L 105 175 M 192 150 L 255 170" stroke="#B84A27" stroke-width="6" stroke-linecap="round"/>
+            
+            <!-- Mũi tên khí nóng thoát lên (Đỏ đất nung) -->
+            <path d="M 180 175 L 180 15" stroke="#B84A27" stroke-width="3.5" stroke-dasharray="6 4"/>
+            <polygon points="180,8 173,22 187,22" fill="#B84A27"/>
+            
+            <!-- Mũi tên khí mát hút vào (Xanh lá mạ) -->
+            <path d="M 40 190 Q 95 190 130 165" fill="none" stroke="#2E5A36" stroke-width="3.5"/>
+            <polygon points="136,161 122,163 129,173" fill="#2E5A36"/>
+            
+            <path d="M 320 190 Q 265 190 230 165" fill="none" stroke="#2E5A36" stroke-width="3.5"/>
+            <polygon points="224,161 231,173 238,163" fill="#2E5A36"/>
+
+            <!-- Nhãn chú thích -->
+            <rect x="198" y="12" width="110" height="24" rx="4" fill="#B84A27"/>
+            <text x="253" y="28" fill="#FFFFFF" font-size="11" font-weight="bold" text-anchor="middle">Khí nóng thoát ra</text>
+
+            <rect x="12" y="152" width="96" height="24" rx="4" fill="#2E5A36"/>
+            <text x="60" y="168" fill="#FFFFFF" font-size="11" font-weight="bold" text-anchor="middle">Khí mát hút vào</text>
+          </svg>
+          <p class="visual-caption">Chênh lệch nhiệt độ và áp suất tạo dòng đối lưu liên tục mà không cần năng lượng cơ học.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bước 1 & 2: Thấu cảm & Xác định vấn đề -->
+  <section id="empathize" class="section">
+    <div class="container">
+      <div class="two-col-grid">
+        
+        <!-- Card 1: Thấu cảm -->
+        <div class="card card-terracotta">
+          <div class="card-badge">01. THẤU CẢM — EMPATHIZE</div>
+          <h2>Hiện trạng khu vực hầm</h2>
+          <ul class="info-list">
+            <li><strong>Khu vực:</strong> Khu vực tầng hầm — Trường THPT Đinh Thiện Lý (HSC).</li>
+            <li><strong>Người sử dụng:</strong> Học sinh, giáo viên và nhân viên nhà trường.</li>
+            <li><strong>Vấn đề cốt lõi:</strong> Không gian hầm quá nóng, bí khí, ít tiếp xúc với không khí tự nhiên dẫn đến tích nhiệt và ngột ngạt.</li>
+            <li><strong>Nhu cầu:</strong> Tăng cường lưu thông không khí, giảm tình trạng nóng bí nhưng không ảnh hưởng đến công năng và kết cấu hiện có.</li>
+            <li><strong>Minh chứng:</strong> Sơ đồ vị trí hầm, ảnh chụp hiện trạng, ghi chép quan sát thực tế và phỏng vấn nhanh người sử dụng.</li>
+          </ul>
+        </div>
+
+        <!-- Card 2: Xác định vấn đề -->
+        <div id="define" class="card card-earth">
+          <div class="card-badge">02. XÁC ĐỊNH VẤN ĐỀ — DEFINE</div>
+          <h2>Câu hỏi thiết kế (How Might We)</h2>
+          <blockquote class="hmw-box">
+            “Làm thế nào để cải tạo khu vực hầm nhằm giúp học sinh và giáo viên giảm tình trạng quá nóng và thiếu thoáng khí, trong phạm vi hệ thống kênh/ống dẫn thông gió lấy cảm hứng từ tổ mối?”
+          </blockquote>
+          <h3>Tiêu chí thành công</h3>
+          <div class="criteria-item">
+            <span class="criteria-num">1</span>
+            <div>
+              <strong>Chức năng sinh học:</strong> Mô hình tái hiện được nguyên lý trao đổi khí của gò mối, thể hiện rõ đường đi của không khí nóng và không khí mới.
+            </div>
+          </div>
+          <div class="criteria-item">
+            <span class="criteria-num">2</span>
+            <div>
+              <strong>Hiệu quả thông gió:</strong> Tạo luồng khí lưu thông rõ ràng qua mô hình, cải thiện nhiệt độ bên trong so với trước khi cải tạo.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Bước 3: Phát triển ý tưởng -->
+  <section id="ideate" class="section section-tinted">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">03. PHÁT TRIỂN Ý TƯỞNG — IDEATE</span>
+        <h2>Lựa chọn giải pháp kiến trúc từ Tổ Mối</h2>
+        <p>Sinh vật mô phỏng: <strong>Tổ mối</strong> — Mạng lưới đường dẫn khí đa tầng kết hợp chênh lệch nhiệt độ và áp suất đẩy khí nóng lên trên, hút khí mát vào dưới.</p>
+      </div>
+
+      <div class="options-grid">
+        <!-- Phương án A (Được chọn) -->
+        <div class="option-card selected">
+          <div class="selected-ribbon">★ Ý TƯỞNG ĐƯỢC CHỌN</div>
+          <h3>Phương án A: Ống phân nhánh & Cột thông gió đứng</h3>
+          <p class="option-desc">
+            Hệ thống ống, kênh dẫn khí phân nhánh nối trực tiếp với cột/cửa thông gió thẳng đứng; thiết kế dạng mô hình mặt cắt ngang.
+          </p>
+          <div class="reason-box">
+            <strong>Lý do lựa chọn:</strong>
+            <ul>
+              <li>Thể hiện trực quan cấu trúc đường dẫn khí phân nhánh và cơ chế đối lưu đặc trưng của tổ mối.</li>
+              <li>Dễ dàng chế tạo mô hình mặt cắt ngang giúp người xem quan sát rõ luồng di chuyển của không khí.</li>
+              <li>Thuận tiện cho việc đo đạc, kiểm thử lưu thông khí và nhiệt độ.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Phương án B -->
+        <div class="option-card">
+          <div class="unselected-ribbon">PHƯƠNG ÁN ĐỐI CHIẾU</div>
+          <h3>Phương án B: Khe dẫn khí dọc trần hầm</h3>
+          <p class="option-desc">
+            Hệ thống ống, khe dẫn khí chạy dọc theo trần hầm kết hợp với các cửa hút - xả đặt ở hai đầu hầm.
+          </p>
+          <div class="limit-box">
+            <strong>Hạn chế:</strong>
+            <ul>
+              <li>Ít thể hiện rõ dạng cột/tháp thông gió thẳng đứng trên mặt cắt ngang.</li>
+              <li>Khó quan sát trực quan cơ chế đẩy khí nóng thoát lên cao theo nguyên lý sinh học của tổ mối.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sơ đồ Biomimicry (Sử dụng bảng màu xanh chủ đạo từ Slide) -->
+  <section id="biomimicry" class="section section-green">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag-green">CHUYỂN GIAO CÔNG NGHỆ SINH HỌC</span>
+        <h2>Sơ đồ Biomimicry: Từ Tự Nhiên Đến Kiến Trúc</h2>
+      </div>
+
+      <div class="flow-container">
+        <div class="flow-step">
+          <div class="step-icon">1</div>
+          <h4>TỰ NHIÊN — TỔ MỐI</h4>
+          <p>Hệ thống khoang và mạng lưới đường dẫn khí đa tầng bên trong gò mối đất.</p>
+        </div>
+
+        <div class="flow-arrow">➔</div>
+
+        <div class="flow-step">
+          <div class="step-icon">2</div>
+          <h4>NGUYÊN LÝ SINH HỌC</h4>
+          <p>Chênh lệch nhiệt độ và áp suất kết hợp cấu trúc ống đứng giúp đẩy khí nóng thoát ra, hút khí mát vào.</p>
+        </div>
+
+        <div class="flow-arrow">➔</div>
+
+        <div class="flow-step highlight-step">
+          <div class="step-icon">3</div>
+          <h4>GIẢI PHÁP KIẾN TRÚC</h4>
+          <p>Hệ thống ống dẫn khí phân nhánh kết hợp cột thông gió thẳng đứng cho tầng hầm trường học.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bước 4 & 5: Tạo mẫu & Kiểm thử -->
+  <section id="prototype" class="section">
+    <div class="container">
+      <div class="two-col-grid">
+        
+        <!-- Tạo mẫu -->
+        <div class="card card-terracotta">
+          <div class="card-badge">04. TẠO MẪU — PROTOTYPE</div>
+          <h2>Các yếu tố thiết kế mô hình</h2>
+          <div class="design-factors">
+            <div class="factor">
+              <strong>Hình dáng:</strong> Hệ thống ống phân nhánh mô phỏng mạng lưới đường dẫn khí của tổ mối kết hợp cột thoát khí đứng.
+            </div>
+            <div class="factor">
+              <strong>Chức năng:</strong> Hỗ trợ trao đổi khí tự nhiên, đưa khí nóng ra ngoài và tăng cường lưu thông không khí mới vào hầm.
+            </div>
+            <div class="factor">
+              <strong>Tỉ lệ:</strong> Kích thước thu nhỏ phù hợp với không gian hầm thực tế, đảm bảo sự cân đối giữa các bộ phận.
+            </div>
+            <div class="factor">
+              <strong>Vật liệu:</strong> Vật liệu dễ gia công mô hình mặt cắt ngang, giúp quan sát rõ cấu trúc và đường đi của luồng khí.
+            </div>
+          </div>
+        </div>
+
+        <!-- Kiểm thử -->
+        <div class="card card-green-border">
+          <div class="card-badge badge-green">05. KIỂM THỬ — TEST</div>
+          <h2>Phương pháp & Tiêu chí đánh giá</h2>
+          <p class="test-goal"><strong>Mục tiêu:</strong> Đánh giá khả năng lưu thông không khí và hiệu quả giảm tích nhiệt của mô hình.</p>
+          <ul class="info-list">
+            <li>Đo nhiệt độ bên trong hầm trước và sau khi lắp đặt hệ thống.</li>
+            <li>Quan sát trực quan hướng di chuyển của luồng khí qua mặt cắt.</li>
+            <li>So sánh kết quả trong cùng điều kiện thử nghiệm.</li>
+          </ul>
+
+          <table class="test-table">
+            <thead>
+              <tr>
+                <th>Nội dung</th>
+                <th>Minh chứng trình bày</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Lưu thông khí</strong></td>
+                <td>Hình ảnh / Video ghi nhận trực quan hướng luồng khí</td>
+              </tr>
+              <tr>
+                <td><strong>Nhiệt độ</strong></td>
+                <td>Bảng số liệu đo đạc trước và sau thử nghiệm</td>
+              </tr>
+              <tr>
+                <td><strong>Cải tiến</strong></td>
+                <td>Điều chỉnh cấu trúc ống hoặc vị trí cửa hút - thoát khí</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <h4>DỰ ÁN BIOMIMICRY — HỆ THỐNG TỔ MỐI</h4>
+        <p>Nhóm 2 • CNCN Lớp 3 • Trường THPT Đinh Thiện Lý</p>
+      </div>
+      <div class="references">
+        <p><strong>Tài liệu tham khảo:</strong> AskNature (Mound Facilitates Gas Exchange) • King, Ocko, & Mahadevan (2015), PNAS • Mick Pearce (Passive Cooling Architecture).</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
